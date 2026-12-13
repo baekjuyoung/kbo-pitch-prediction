@@ -8,32 +8,37 @@ LG Aimers 9기에서 진행한 KBO 데이터를 활용한 머신러닝 기반 �
 - 기간: 2026.08
 - 주제: KBO 데이터를 활용한 제구 성공 확률 예측
 
+<br>
 
 ## Tech Stack
 
 ### Language
 - Python
 
+
 ### Data Analysis
 - Pandas
 - NumPy
+
 
 ### Machine Learning
 - CatBoost
 - LightGBM (모델 비교 및 중간 실험)
 
+
 ### Version Control
 - Git
 - GitHub
 
-## 주요 기능
+<br>
 
+## 주요 기능
 
 ### 데이터 전처리 및 분석
 - KBO 야구 경기 데이터 전처리
 - 탐색적 데이터 분석을 통한 데이터 특성 파악
 - 경기 상황 및 투구 관련 변수 분석
-- 
+
 
 ### Feature Engineering
 - 투수 및 타자의 시즌별 기록 활용
@@ -46,18 +51,22 @@ LG Aimers 9기에서 진행한 KBO 데이터를 활용한 머신러닝 기반 �
 - 다양한 특성 조합 및 모델 설정 실험
 - 서로 다른 Seed를 적용한 CatBoost 모델 학습
 - 16개의 CatBoost 모델을 활용한 앙상블 구성
-- 
+
 
 ### 최종 예측
 - 입력 데이터 전처리 및 특성 생성
 - 학습된 모델을 활용한 제구 성공 확률 예측
 - 앙상블을 통한 최종 예측 결과 생성
 
+<br>
+
 ## 최종 모델 구성
 
 최종 제출 모델은 서로 다른 Seed를 적용한 16개의 CatBoost 모델을 결합한 앙상블 방식으로 구성했습니다.
 
 단일 모델에 의존하기보다 여러 모델의 예측 결과를 결합하여 예측 성능과 안정성을 개선하고자 했습니다.
+
+<br>
 
 ## 프로젝트 구조
 
@@ -77,6 +86,7 @@ kbo-pitch-prediction/
 - `requirements.txt`: 프로젝트 실행에 필요한 Python 라이브러리
 - `.gitignore`: 데이터 및 불필요한 파일의 Git 추적 방지
 
+<br>
 
 ## 데이터 공개 안내
 
