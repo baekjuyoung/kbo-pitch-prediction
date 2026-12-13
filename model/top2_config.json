@@ -1,0 +1,35 @@
+{
+  "enabled": true,
+  "source_seasons": [
+    2022,
+    2023,
+    2024
+  ],
+  "blend_hand": 0.5,
+  "blend_pitcher": 0.5,
+  "hand": {
+    "group_cols": [
+      "pitcher_hand",
+      "batter_hand",
+      "balls_before",
+      "strikes_before",
+      "outs_before"
+    ],
+    "alpha": 50.0,
+    "clip": 0.003,
+    "fallback": 0.0,
+    "state_file": "top2_hand_count_outs.csv"
+  },
+  "pitcher": {
+    "group_cols": [
+      "pitcher_id",
+      "balls_before",
+      "strikes_before"
+    ],
+    "alpha": 1000.0,
+    "clip": 0.01,
+    "fallback": 0.0,
+    "state_file": "top2_pitcher_count.csv"
+  },
+  "fallback_rule": "Unseen residual-correction group receives zero correction, matching temporal OOF validation."
+}
